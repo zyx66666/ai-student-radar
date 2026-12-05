@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-05T05:00:04.650957+00:00",
-    "collected_count": 164,
-    "filtered_count": 104,
+    "generated_at": "2026-12-05T18:31:54.746750+00:00",
+    "collected_count": 161,
+    "filtered_count": 101,
     "kept_count": 60,
-    "source_count": 6,
+    "source_count": 5,
     "analysis_provider": "local_rules",
     "schedule_label": "每日北京时间 08:00 / 12:00 / 18:00 自动采集"
   },
@@ -20,9 +20,9 @@
   "clusters": [
     {
       "topic": "机器人/具身智能",
-      "heat": 92,
-      "article_count": 20,
-      "why_hot": "机器人/具身智能在最近资讯中出现 20 次，代表事件是《Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates》。",
+      "heat": 93,
+      "article_count": 19,
+      "why_hot": "机器人/具身智能在最近资讯中出现 19 次，代表事件是《Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates》。",
       "student_action": "整理技术关键词，并设计一个 ROS、仿真或 VLA 相关的小复现实验。",
       "article_ids": [
         11105,
@@ -51,8 +51,8 @@
     {
       "topic": "Agent 应用与 AI 产品",
       "heat": 88,
-      "article_count": 27,
-      "why_hot": "Agent 应用与 AI 产品在最近资讯中出现 27 次，代表事件是《PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization》。",
+      "article_count": 28,
+      "why_hot": "Agent 应用与 AI 产品在最近资讯中出现 28 次，代表事件是《PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization》。",
       "student_action": "拆解任务链路、工具调用和评价指标，沉淀为 Agent 产品或项目卡片。",
       "article_ids": [
         11035,
@@ -1036,46 +1036,6 @@
       "pm_value": "可提炼为趋势观察，判断技术变化如何影响产品机会。",
       "difficulty": "进阶",
       "read_time": "5 min",
-      "next_action": "整理技术关键词，并设计一个 ROS、仿真或 VLA 相关的小复现实验。"
-    },
-    {
-      "id": 10979,
-      "title": "Motional goes driverless in Las Vegas",
-      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-02T13:00:00+00:00",
-      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
-      "category": "机器人/具身智能",
-      "tags": [
-        "TechCrunch",
-        "创业",
-        "AI产品",
-        "机器人",
-        "具身智能",
-        "自动驾驶"
-      ],
-      "score": 75,
-      "one_sentence_summary": "这条内容关注《Motional goes driverless in Las Vegas》，适合作为机器人/具身智能方向的每日追踪素材。",
-      "importance": "它和机器人/具身智能相关，可作为学习路线、科研计划或产品案例库的素材。",
-      "audience": "AI/机器人方向本科生、准备申请研究生的同学",
-      "action_suggestion": "整理技术关键词，并设计一个 ROS、仿真或 VLA 相关的小复现实验。",
-      "relevance_score": 94,
-      "credibility_score": 78,
-      "novelty_score": 63,
-      "trend_score": 60,
-      "actionability_score": 52,
-      "spam_score": 0,
-      "final_score": 75,
-      "analysis_provider": "local_rules",
-      "is_favorite": false,
-      "created_at": "2026-12-02T18:54:11.565955+00:00",
-      "tldr": "这条内容关注《Motional goes driverless in Las Vegas》，适合作为机器人/具身智能方向的每日追踪素材。",
-      "why_it_matters": "它和机器人/具身智能相关，可作为学习路线、科研计划或产品案例库的素材。",
-      "student_value": "AI/机器人方向本科生、准备申请研究生的同学",
-      "research_value": "适合沉淀到机器人方向科研计划，关注 VLA、控制、仿真和真实数据闭环。",
-      "pm_value": "可提炼为趋势观察，判断技术变化如何影响产品机会。",
-      "difficulty": "中高",
-      "read_time": "2 min",
       "next_action": "整理技术关键词，并设计一个 ROS、仿真或 VLA 相关的小复现实验。"
     },
     {
@@ -2418,6 +2378,45 @@
       "difficulty": "进阶",
       "read_time": "5 min",
       "next_action": "按研究问题、方法、数据集、结果、局限和可复现性写一页论文阅读笔记。"
+    },
+    {
+      "id": 11139,
+      "title": "GlimpseBC: Learning Saccadic Visual Policies from Global View Demonstrations",
+      "url": "https://arxiv.org/abs/2612.06251v1",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-03T18:43:32+00:00",
+      "summary": "Visual policies often process entire camera frames at every step, despite only small regions being relevant to control. In this paper, we study behavioral cloning subject to a hard pixel constraint. We introduce GlimpseBC, a simple learning algorithm in which a model jointly learns where to look and what to do from offline global view trajectories. Our model uses a differentiable crop to learn where to look from full-frame trajectories during training and a hard crop during inference, ensuring that it cannot access full-frame observations. On RoboMimic and Push-T, our models are competitive with full-frame policies (with comparable architecture) while reducing the computational cost in both ",
+      "category": "开源项目",
+      "tags": [
+        "arXiv",
+        "机器学习",
+        "论文",
+        "大模型",
+        "开源项目"
+      ],
+      "score": 69,
+      "one_sentence_summary": "这条内容关注《GlimpseBC: Learning Saccadic Visual Policies from Global View Demonstrations》，适合作为开源项目方向的每日追踪素材。",
+      "importance": "它和开源项目相关，可作为学习路线、科研计划或产品案例库的素材。",
+      "audience": "AI/机器人方向本科生、准备申请研究生的同学",
+      "action_suggestion": "打开仓库看 README、安装路径和 issue，记录一个 2 小时可完成的上手任务。",
+      "relevance_score": 64,
+      "credibility_score": 84,
+      "novelty_score": 69,
+      "trend_score": 55,
+      "actionability_score": 77,
+      "spam_score": 0,
+      "final_score": 69,
+      "analysis_provider": "local_rules",
+      "is_favorite": false,
+      "created_at": "2026-12-04T11:53:16.676879+00:00",
+      "tldr": "这条内容关注《GlimpseBC: Learning Saccadic Visual Policies from Global View Demonstrations》，适合作为开源项目方向的每日追踪素材。",
+      "why_it_matters": "它和开源项目相关，可作为学习路线、科研计划或产品案例库的素材。",
+      "student_value": "AI/机器人方向本科生、准备申请研究生的同学",
+      "research_value": "可转化为论文阅读笔记，重点拆研究问题、方法、数据集、结果和局限。",
+      "pm_value": "适合分析开源项目的用户场景、上手门槛、社区活跃度和产品化机会。",
+      "difficulty": "进阶",
+      "read_time": "5 min",
+      "next_action": "打开仓库看 README、安装路径和 issue，记录一个 2 小时可完成的上手任务。"
     }
   ]
 }
